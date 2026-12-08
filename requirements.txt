@@ -1,0 +1,6 @@
+
+SQLAlchemy>=2.0,<3.0
+pyodbc>=5.0
+chromadb>=0.5
+python-dotenv>=1.0
+google-genai>=1.0
